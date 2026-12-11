@@ -1,15 +1,36 @@
+@font-face {
+  font-family: "CozetteVector";
+  src: url("/fonts/CozetteVector.woff2") format("woff2");
+  font-weight: normal;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "CozetteVector";
+  src: url("/fonts/CozetteVectorBold.woff2") format("woff2");
+  font-weight: bold;
+  font-style: normal;
+  font-display: swap;
+}
+
 :root {
   --background-color: #000;
-  --foreground-color: #e5e5e5;
-  --foreground-secondary-color: #7f7f7f;
-  --link-color: #cdcd00;
+  --foreground-color: #ffb000;
+  --foreground-secondary-color: #ff8c00;
+  --link-color: #ffd27f;
 }
 
 body {
   background-color: var(--background-color);
   color: var(--foreground-color);
-  font-family: monospace;
+  font-family: "CozetteVector", monospace;
   font-size: 1.3em;
+}
+
+main {
+  max-width: 75%;
+  margin: 0 auto;
 }
 
 ::selection {
@@ -31,20 +52,21 @@ a:hover {
 }
 
 .container {
-  max-width: 600px;
+  max-width: 768px;
   margin: 0 auto;
 }
 
 header {
   display: flex;
   justify-content: center;
-  gap: 3em;
+  gap: 2.5em;
   margin-top: 2em;
   margin-bottom: 6em;
 }
 
 header a:hover {
-  font-weight: 900;
+  color: var(--background-color);
+  background-color: var(--link-color);
   text-decoration: none;
 }
 
@@ -58,19 +80,18 @@ header a:hover {
   display: block;
   margin: auto;
   margin-bottom: 1.8em;
-  clip-path: polygon(
-    50% 0%,
-    90% 20%,
-    100% 60%,
-    75% 100%,
-    25% 100%,
-    0% 60%,
-    10% 20%
-  );
+  clip-path: polygon(50% 0%,
+      90% 20%,
+      100% 60%,
+      75% 100%,
+      25% 100%,
+      0% 60%,
+      10% 20%);
 }
 
 blockquote {
   margin-top: 2em;
+  text-align: center;
   color: var(--foreground-secondary-color);
 }
 

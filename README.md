@@ -1,0 +1,3 @@
+- Made with pure HTML & CSS, no JavaScript
+- Colors: [Amber CRT Retro](https://gogh.website/amber-crt-retro/)
+- Font: [Cozette](https://github.com/the-moonwitch/Cozette) 💜
