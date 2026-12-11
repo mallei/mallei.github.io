@@ -15,6 +15,7 @@
 }
 
 :root {
+  color-scheme: dark;
   --background-color: #000;
   --foreground-color: #ffb000;
   --foreground-secondary-color: #ff8c00;
