@@ -101,3 +101,76 @@ blockquote {
   flex-direction: column;
   gap: 0.25em;
 }
+
+/* ---------- Responsiveness (desktop layout above 768px is untouched) ---------- */
+
+html {
+  -webkit-text-size-adjust: 100%;
+  text-size-adjust: 100%;
+}
+
+p,
+li,
+div {
+  overflow-wrap: anywhere;
+}
+
+img {
+  max-width: 100%;
+  height: auto;
+}
+
+.banner {
+  overflow-x: auto;
+  max-width: 100%;
+}
+
+@media (max-width: 768px) {
+  body {
+    font-size: 1.1em;
+    margin: 0;
+  }
+
+  .container {
+    padding: 0 1.25rem;
+  }
+
+  main {
+    max-width: 100%;
+  }
+
+  header {
+    flex-wrap: wrap;
+    gap: 0.5em 1.25em;
+    margin-top: 1.25em;
+    margin-bottom: 3em;
+  }
+
+  .banner {
+    margin-bottom: 2em;
+  }
+
+  .avatar {
+    width: 55%;
+    max-width: 260px;
+  }
+}
+
+@media (max-width: 400px) {
+  body {
+    font-size: 1em;
+  }
+
+  .container {
+    padding: 0 1rem;
+  }
+
+  header {
+    gap: 0.4em 1em;
+    margin-bottom: 2.25em;
+  }
+
+  .avatar {
+    width: 65%;
+  }
+}
